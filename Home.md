@@ -29,4 +29,5 @@ $docker load ...
 
 Some useful websites:
 https://www.digitalocean.com/community/tutorials/how-to-remove-docker-images-containers-and-volumes - remove images/containers commands
+
 https://www.youtube.com/watch?v=iqqDU2crIEQ&t=1002s -> how to get started working with Docker (17:30 to see how to setup a docker repository)
