@@ -1,5 +1,6 @@
 - check our_mul encoding is in agreement with the paper
 - fix explanation for precsion relative (80%)
+- discrepancies in precision-increasing-bitwidth?
 - fixed CPU ID in bash script for performance, is this okay? 
 - graph_performance accept a file
 - change repo name to something more meaningful
