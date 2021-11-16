@@ -10,7 +10,7 @@
 - Artifact LICENSE
     - update in Citations.cff
 - update perf_sh number of tnums
-- mention scripts in pdf
+- mention const_freq scripts in pdf
 
 
 
