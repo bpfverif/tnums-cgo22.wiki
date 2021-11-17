@@ -1,7 +1,4 @@
-Welcome to the cgo22-artifact wiki!
-
 How to setup DOCKER (for future use)
-05/08/21
 
 How to setup, run and save docker (should be useful down the line):
 
